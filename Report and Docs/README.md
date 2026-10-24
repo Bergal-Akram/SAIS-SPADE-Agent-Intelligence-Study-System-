@@ -1,8 +1,8 @@
-# Collaborative Study Intelligence System
+# SAIS (SPADE Agent Intelligence & Study System)
 
 ## Overview
 
-The **Collaborative Study Intelligence System** is an advanced Distributed Multi-Agent System (MAS) designed to automate, optimize, and evaluate academic study sessions. Developed as a Master 1 project in Artificial Intelligence and Data Science at the University of Larbi Ben M'Hidi, the system orchestrates a swarm of specialized AI agents. These agents work concurrently to generate tailored pedagogical strategies, fetch domain-specific resources, and construct interactive quizzes.
+The **SAIS (SPADE Agent Intelligence & Study System)** is an advanced Distributed Multi-Agent System (MAS) designed to automate, optimize, and evaluate academic study sessions. Developed as a Master 1 project in Artificial Intelligence and Data Science at the University of Larbi Ben M'Hidi, the system orchestrates a swarm of specialized AI agents. These agents work concurrently to generate tailored pedagogical strategies, fetch domain-specific resources, and construct interactive quizzes.
 
 ## Key Features
 
